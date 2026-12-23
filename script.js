@@ -24,7 +24,7 @@ form.addEventListener("submit", function(event) {
 
     formMessage.style.color = "green";
     formMessage.textContent =
-        "Сообщение отправлено, спрасибо за обратную связь!";
+        "Сообщение отправлено, спасибо за обратную связь!";
 
     form.reset();
 
