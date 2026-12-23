@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Мой сайт — Портфолио</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Навигационное меню -->
+    <header>
+        <nav class="navigation">
+            <div class="logo"></div>
+
+            <ul class="menu">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#gallery">Галерея</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- Главная -->
+        <section id="home" class="home section">
+
+            <div class="home-text">
+                <h1>Гордеев Михаил Евгеньевич</h1>
+
+                <p>
+                    Студент 1 курса. Направление Инфокоммуникационные технологии и системы связи.
+                </p>
+
+                <a href="#about" class="button">Узнать больше</a>
+            </div>
+
+            <div class="home-image">
+                <img src="images/profile.jpg"
+                     alt="Моя фотография">
+            </div>
+
+        </section>
+
+
+        <!-- Обо мне -->
+        <section id="about" class="about section">
+
+            <h2>Обо мне</h2>
+
+            <div class="about-content">
+
+                <div class="about-text">
+                    <p>
+                        Меня зовут Михаил. Я студент Санкт-Петербургского государственного университета аэрокосмического приборостроения (ГУАП), 			обучаюсь по направлению, связанному с инфокоммуникационными технологиями и системами связи.
+
+			Интересуюсь программированием, разработкой программного обеспечения, тестированием и информационной безопасностью. 				Стараюсь не ограничиваться только теорией, поэтому уделяю внимание практическим проектам, изучению новых инструментов и 			технологий. В свободное время занимаюсь разработкой собственных программ, экспериментирую с различными технологиями и 				изучаю принципы работы компьютерных сетей.
+
+			Также интересуюсь музыкой и её созданием. Считаю, что постоянное обучение, практика и стремление разбираться в новых 				вещах помогают развиваться и достигать поставленных целей.
+                    </p>
+
+                    <p>
+                        	Мои цели на будущее: 
+			<p>1) Доработать индивидуального мобильного ИИ Ассистента.</p>
+			<p>2) Разработать собственное ИИ ядро для обучения модели.</p>
+			<p>3) Записать несколько музыкальных треков.</p>
+                    </p>
+                </div>
+
+                <div class="skills">
+                    <h3>Мои навыки и интересы:</h3>
+
+                    <ul>
+                        <li>Программирование</li>
+                        <li>Тестирование программ</li>
+                        <li>Информационные технологии</li>
+                        <li>Информационная безопасность</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Галерея -->
+        <section id="gallery" class="gallery section">
+
+            <h2>Галерея</h2>
+
+            <p class="gallery-description">
+                Несколько фотографий и моментов из моей жизни.
+            </p>
+
+            <div class="gallery-grid">
+
+                <img src="images/photo1.jpg" alt="Фотография 1">
+
+                <img src="images/photo2.jpg" alt="Фотография 2">
+
+                <img src="images/photo3.jpg" alt="Фотография 3">
+
+                <img src="images/photo4.jpg" alt="Фотография 4">
+
+            </div>
+
+        </section>
+
+
+        <!-- Контакты -->
+        <section id="contacts" class="contacts section">
+
+            <h2>Контакты</h2>
+
+            <div class="contacts-content">
+
+                <div class="contact-info">
+
+                    <p>
+                        Email:
+                        <a href="mailto:cyuihnd10@gmail.com">
+                            cyuihnd10@gmail.com
+                        </a>
+                    </p>
+
+                    <p>
+                        Телефон:
+                        <a href="tel:+79991234567">
+                            +7 (999) 123-45-67
+                        </a>
+                    </p>
+
+                    <p>
+                        VK:
+                        <a href="https://vk.com/albafoxbtw"
+                           target="_blank">
+                            Моя страница
+                        </a>
+                    </p>
+
+                    <p>
+                        Telegram:
+                        <a href="https://t.me/albaxfox"
+                           target="_blank">
+                            Мой профиль
+                        </a>
+                    </p>
+
+                </div>
+
+
+                <!-- Форма обратной связи -->
+                <div class="contact-form">
+
+                    <h3>Напиши мне</h3>
+
+                    <form id="contactForm" novalidate>
+
+                        <label for="name">Имя</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            required
+                            placeholder="Ваше имя"
+                        >
+
+
+                        <label for="email">Email</label>
+
+                        <input
+                            type="text"
+                            id="email"
+                            name="email"
+                            required
+                            placeholder="Ваш email"
+                        >
+
+
+                        <label for="message">Сообщение</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            required
+                            placeholder="Ваше сообщение"
+                        ></textarea>
+
+
+                        <button type="submit" class="button">
+                            Отправить письмо
+                        </button>
+
+                        <p id="formMessage" class="form-message"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Подвал сайта -->
+    <footer>
+
+        <p>© 2026 Гордеев Михаил. Все права защищены.</p>
+
+        <div class="footer-links">
+            <a href="https://vk.com/albafoxbtw" target="_blank">VK</a>
+            <a href="https://t.me/albaxfox" target="_blank">Telegram</a>
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
