@@ -334,3 +334,19 @@ footer p {
         font-size: 14px;
     }
 }
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.footer-links img {
+    width: 28px;
+    height: 28px;
+    transition: transform 0.2s;
+}
+
+.footer-links img:hover {
+    transform: scale(1.15);
+}
